@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicația Mea Meteo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Prognoză Meteo</h1>
+        
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Introdu orașul (ex: Bucuresti)">
+            <button id="searchBtn">Caută</button>
+        </div>
+
+        <div id="weatherResult" class="result-box">
+            <h2 id="cityName">Orașul tău</h2>
+            <p id="temp">-- °C</p>
+            <p id="desc">Descriere vreme</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
